@@ -1,1 +1,1 @@
-![](https://github.com/jiyun613/gameRecommend/blob/master/%EC%BA%A1%EC%B2%98.PNG)
+![](https://github.com/jiyun613/gameRecommend/blob/master/%EC%BA%A1%EC%B2%98.PNG)![](https://github.com/jiyun613/gameRecommend/blob/master/2.PNG)
